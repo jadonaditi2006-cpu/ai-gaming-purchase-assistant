@@ -1,0 +1,32 @@
+# --- Core ---
+python-dotenv==1.0.1
+pyyaml==6.0.1
+
+# --- Backend / API ---
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+sqlalchemy==2.0.30
+alembic==1.13.1
+
+# --- Frontend ---
+streamlit==1.35.0
+
+# --- HTTP (calling CheapShark / GamerPower public APIs) ---
+requests==2.32.3
+
+# --- AI / NLP (matches your course: embeddings, semantic search, clustering) ---
+sentence-transformers==3.0.1
+scikit-learn==1.5.0
+numpy==1.26.4
+torch==2.3.1
+
+# --- Purchase Advisor (optional, only used if ANTHROPIC_API_KEY is set) ---
+anthropic==0.28.0
+
+# --- Reporting / graphs ---
+plotly==5.22.0
+pandas==2.2.2
+
+# --- Testing ---
+pytest==8.2.2
+httpx==0.27.0

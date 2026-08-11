@@ -1,0 +1,16 @@
+app_name: "AI Gaming Purchase Assistant"
+stores_covered:
+  - Steam
+  - Epic Games Store
+  - GOG
+  - Fanatical
+  - Humble Bundle
+  - GreenManGaming
+giveaway_platforms:
+  - epic-games-store
+  - steam
+  - gog
+  - pc
+recommendation:
+  embedding_model: all-MiniLM-L6-v2
+  default_top_k: 5
